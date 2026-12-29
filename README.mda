@@ -1,0 +1,71 @@
+Intelligent Multi-Dimensional Analysis for DeepFake Video Identification
+
+📌 Project Overview
+
+Intelligent Multi-Dimensional Analysis for DeepFake Video Identification is a project focused on identifying manipulated or fake videos using intelligent analysis techniques.
+
+The project aims to distinguish genuine videos from DeepFake videos through computational analysis and machine learning-based approaches.
+
+The implementation is performed using Python in Google Colab, with training and testing datasets stored in Google Drive.
+
+ 🎯 Objectives
+
+- To identify DeepFake videos accurately.
+- To analyze videos for detecting manipulated content.
+- To utilize training and testing datasets for model development and evaluation.
+- To explore intelligent techniques for video identification.
+- To contribute to the detection of fake and manipulated digital media.
+
+🛠️ Technologies Used
+
+- Python
+- Google Colab
+- Machine Learning / Deep Learning
+- Google Drive
+- Video Processing
+
+ 💻 Project Implementation
+
+The complete source code and implementation are available in Google Colab.
+
+🔗 **Google Colab Notebook:**
+
+[Click Here to View and Execute the Project](https://colab.research.google.com/drive/14fidc-uJyxPpLYxaobUIV97qB_sHM5Ux?usp=sharing)
+
+ 📂 Dataset
+
+The datasets used in this project are stored in Google Drive.
+
+ Dataset 1
+
+[Access Dataset 1](https://drive.google.com/drive/folders/1YM-FdoIaV0TpmQA7FjWrofHdmaQHX-6P?usp=drive_link)
+
+ Dataset 2
+
+[Access Dataset 2](https://drive.google.com/drive/folders/1T-Bb_HsGvB_YZfsaEo8DVw69r3gMGKKC?usp=drive_link)
+
+These datasets are used for the training, testing, and evaluation of the project.
+
+ ⚙️ How to Run the Project
+
+1. Open the Google Colab notebook using the provided link.
+2. Ensure that the Google Drive datasets are accessible.
+3. Mount Google Drive in Google Colab if required.
+4. Install the required Python libraries.
+5. Execute the notebook cells in the specified order.
+6. Observe the output and model evaluation results.
+
+ 📊 Expected Outcome
+
+The project aims to identify whether a given video is genuine or manipulated using DeepFake detection techniques.
+
+The implementation and outputs can be viewed in the Google Colab notebook.
+
+ 🔗 Project Links
+
+- Source Code: [Google Colab](https://colab.research.google.com/drive/14fidc-uJyxPpLYxaobUIV97qB_sHM5Ux?usp=sharing)
+- Dataset 1: [Google Drive](https://drive.google.com/drive/folders/1YM-FdoIaV0TpmQA7FjWrofHdmaQHX-6P?usp=drive_link)
+- Dataset 2: [Google Drive](https://drive.google.com/drive/folders/1T-Bb_HsGvB_YZfsaEo8DVw69r3gMGKKC?usp=drive_link)
+
+👩‍💻 Author
+Peeka Anuhya
